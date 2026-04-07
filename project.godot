@@ -1,0 +1,10 @@
+; Godot 4 project file
+config_version=5
+
+[application]
+config/name="Test Match Cricket"
+config/features=PackedStringArray("4.2")
+run/main_scene=""
+
+[physics]
+common/physics_ticks_per_second=60
